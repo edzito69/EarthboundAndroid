@@ -1,0 +1,32 @@
+EARTHBOUND — ESTADO DA INTEGRAÇÃO DOS IDIOMAS
+
+Idiomas funcionais nesta build, no jogo e no F1/F2: inglês e português brasileiro.
+Espanhol e chinês ainda não estão disponíveis como opções funcionais.
+
+ESPANHOL
+O arquivo EarthBound in Spanish.rar fornecido pelo usuário contém um IPS.
+O resultado aplicado em memória à ROM USA privada tem CRC32 162b874c,
+correspondente à tradução espanhola 4.0 de ShadowOne333 já auditada.
+Créditos: ShadowOne333 e todos os colaboradores reconhecidos pelo projeto:
+https://github.com/ShadowOne333/EarthBound-Spanish-Translation
+Obrigado à equipe pela tradução, pesquisa e ferramentas para a comunidade.
+O repositório identifica GPL-3.0. Licenças e créditos originais deverão ser
+revistos e preservados quando houver integração efetiva dos recursos.
+
+O patch expande a ROM para 4 MiB e modifica também dados de NPCs/inimigos.
+Importá-lo integralmente não é compatível com a lógica atual do motor C.
+É necessário adaptar os textos, endereços, fontes e a troca de idiomas.
+O arquivo fornecido e a ROM do usuário permanecem intactos.
+
+CHINÊS
+A pesquisa localizou Imavoyc/Mother2Gba-chs, feito para Mother 1+2 de GBA,
+baseado na tradução inglesa de JeffMan:
+https://github.com/Imavoyc/Mother2Gba-chs
+Obrigado a Imavoyc, JeffMan e seus colaboradores pelo trabalho comunitário.
+Esse projeto não é um patch de SNES. Seus textos chineses de dois bytes e
+fontes dependem de outro motor. Nenhum código, fonte ou texto dele foi
+incluído nesta build. Não foi instalada uma tradução chinesa SNES verificada.
+
+Os agradecimentos acima registram pesquisa, não integração concluída nem
+apoio oficial das equipes. Os Read Mes personalizados originais continuam
+preservados. Estes documentos adicionais esclarecem o estado dos idiomas.
