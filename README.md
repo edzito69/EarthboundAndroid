@@ -1,7 +1,9 @@
-EARTHBOUND Ver.3.0 — ANDROID QUICK START
+## EARTHBOUND Ver.4.5 — ANDROID QUICK START
+
 Android 8.0+ ARM64. Install EarthBound Android 3.6.4.apk, then use Choose ROM
 to import your own original unpatched EarthBound (USA) .sfc/.smc (3 MiB,
 with or without a 512-byte copier header). Extract ZIP files first.
+
 The standard APK contains no ROM and requests no internet or broad storage
 permission. The source file remains unchanged. ROM, saves and settings are
 kept in private app storage; uninstalling removes them.
@@ -22,7 +24,7 @@ or emulator yet. Device performance, audio and real touch remain unverified.
 
 Full instructions, credits and third-party terms follow:
 
-EARTHBOUND PC — Version 3.6
+EARTHBOUND PC PORT COOP / ANDROID — Version 4.5
 
 PROJECT ORIGIN AND COMMUNITY CREDITS
 
@@ -63,6 +65,6 @@ upstream authors maintain or endorse its modifications.
 ALL RELEASES DO NOT INLCUDES ANY ROM
 
 
-Thank you!!
+Thank you all!
 
 DOING!
